@@ -3,6 +3,46 @@
 
 export const projects = [
   {
+    id: 'paysplit',
+    featured: true,
+    title: 'PaySplit',
+    category: 'Full-Stack · Fintech',
+    badges: ['Full-Stack', 'Fintech'],
+    description:
+      'A salary-splitting app for Nigerian workers. Salary paid into a personal account number is automatically divided into wallets by user-defined rules, with identity verification, receipts, statements and a full admin area.',
+    technologies: ['React', 'Node.js', 'Supabase (PostgreSQL)', 'Monnify', 'Dojah KYC', 'Brevo'],
+    githubUrl: 'https://github.com/joywuese74-web/Paysplit-for-TalentNation',
+    liveUrl: '', // paste the live PaySplit URL here, or leave blank to hide the button
+    image: null, // add a screenshot later, e.g. '/projects/paysplit.png'
+    status: 'Complete',
+    caseStudy: {
+      overview:
+        'PaySplit lets a user receive salary into a dedicated account number and have it split automatically into wallets, such as savings and bills, according to rules they set.',
+      problem:
+        'Salary arrives as one lump sum, and people who want to save or budget have to move the money by hand each month.',
+      solution:
+        'Each user gets a salary account. When money arrives, their rules split it automatically across wallets, and every movement is recorded in a ledger with receipts and statements.',
+      role:
+        'Built the application end-to-end for the Talent Nation practical, working from a product requirements document (PRD) with 33 functional requirements.',
+      keyFeatures: [
+        'Sign-up with email verification, plus BVN/NIN and selfie identity checks',
+        'Salary account, wallets, beneficiaries and rule-based automatic splits, plus Run Now',
+        'Transactions, receipts, statements and email notifications',
+        'Admin area for managing users, admins and test salary pay-ins',
+        'Profile photo upload, audit log, rate limiting and idempotent payments',
+        'Responsive layout that works on phones',
+      ],
+      challenges:
+        'Keeping money correct: the same payment notification must never be applied twice, and every split has to balance exactly.',
+      solutions:
+        'Used a ledger for every movement, idempotency checks on payments, and 43 automated tests covering the money rules.',
+      outcome:
+        'A working fintech application covering all 33 functional requirements of the PRD, submitted for the Talent Nation practical.',
+      lessons:
+        'Learned to work from a written requirements document, trace each requirement to code, and document decisions where the PRD left a choice.',
+    },
+  },
+  {
     id: 'laura',
     featured: true,
     title: "L'AURA",
