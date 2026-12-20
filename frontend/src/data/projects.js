@@ -83,7 +83,7 @@ export const projects = [
   },
   {
     id: 'ascii-art-web',
-    featured: false,
+    featured: true,
     title: 'ASCII Art Web',
     category: 'Go · Web Application',
     badges: ['Go', 'Backend'],
