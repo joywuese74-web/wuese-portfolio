@@ -13,7 +13,7 @@ export const projects = [
     technologies: ['React', 'Node.js', 'Express', 'Supabase (PostgreSQL)', 'Monnify', 'Dojah KYC', 'Brevo'],
     githubUrl: 'https://github.com/joywuese74-web/Paysplit-for-TalentNation',
     liveUrl: 'https://paysplit-for-talent-nation.vercel.app',
-    image: null, // add a screenshot later, e.g. '/projects/paysplit.png'
+    image: '/projects/paysplit.png',
     status: 'Complete',
     caseStudy: {
       overview:
@@ -90,7 +90,7 @@ export const projects = [
     description:
       'A Go-based web application that converts user text into ASCII art using banner file parsing.',
     technologies: ['Go', 'HTML/CSS', 'Banner file parsing'],
-    githubUrl: 'https://github.com/joywuese74-web/PLACEHOLDER_REPO',
+    githubUrl: 'https://github.com/joywuese74-web/ascii-art-web',
     liveUrl: '',
     image: null,
     status: 'Complete',
@@ -128,7 +128,7 @@ export const projects = [
     description:
       'A command-line calculator built in Go, supporting core arithmetic operations with interactive input handling.',
     technologies: ['Go'],
-    githubUrl: 'https://github.com/joywuese74-web/PLACEHOLDER_REPO',
+    githubUrl: 'https://github.com/joywuese74-web', // TODO: replace with the CLI Calculator repo link
     liveUrl: '',
     image: null,
     status: 'Complete',

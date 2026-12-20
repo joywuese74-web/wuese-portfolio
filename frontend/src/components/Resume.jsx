@@ -1,7 +1,6 @@
 import { useReveal } from '../hooks/useReveal'
 
-// Replace with the actual path once the resume PDF is added, e.g. '/resume.pdf'
-const RESUME_URL = '/resume-placeholder.pdf'
+const RESUME_URL = '/resume.pdf'
 
 export default function Resume() {
   const ref = useReveal()
