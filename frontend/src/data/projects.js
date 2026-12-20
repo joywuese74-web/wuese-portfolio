@@ -10,9 +10,9 @@ export const projects = [
     badges: ['Full-Stack', 'Fintech'],
     description:
       'A salary-splitting app for Nigerian workers. Salary paid into a personal account number is automatically divided into wallets by user-defined rules, with identity verification, receipts, statements and a full admin area.',
-    technologies: ['React', 'Node.js', 'Supabase (PostgreSQL)', 'Monnify', 'Dojah KYC', 'Brevo'],
+    technologies: ['React', 'Node.js', 'Express', 'Supabase (PostgreSQL)', 'Monnify', 'Dojah KYC', 'Brevo'],
     githubUrl: 'https://github.com/joywuese74-web/Paysplit-for-TalentNation',
-    liveUrl: '', // paste the live PaySplit URL here, or leave blank to hide the button
+    liveUrl: 'https://paysplit-for-talent-nation.vercel.app',
     image: null, // add a screenshot later, e.g. '/projects/paysplit.png'
     status: 'Complete',
     caseStudy: {
@@ -50,12 +50,11 @@ export const projects = [
     badges: ['Full-Stack', 'Web Development'],
     description:
       "A beauty and wellness marketplace connecting customers with professional service providers — supporting multi-skill provider profiles, service discovery, and booking.",
-    // Replace with actual stack once confirmed.
-    technologies: ['PLACEHOLDER_TECH_1', 'PLACEHOLDER_TECH_2', 'PLACEHOLDER_TECH_3'],
-    githubUrl: 'https://github.com/joywuese74-web/PLACEHOLDER_REPO',
-    liveUrl: '', // add live URL when deployed, otherwise leave blank to hide the button
+    technologies: ['React', 'Vite', 'Tailwind CSS', 'FastAPI (Python)', 'SQLite', 'Paystack', 'Brevo'],
+    githubUrl: 'https://github.com/joywuese74-web/The-L-aura',
+    liveUrl: 'https://joywuese74-web.github.io/The-L-aura/',
     image: '/projects/Laura.png', // e.g. '/projects/laura-cover.png'
-    status: 'In development',
+    status: 'Live',
     caseStudy: {
       overview:
         "L'AURA is a marketplace built to connect customers with beauty and wellness professionals in one place — profiles, service listings, and bookings brought together in a single product.",
@@ -77,7 +76,7 @@ export const projects = [
       solutions:
         'Built a flexible schema that treats each service as its own record linked to a provider, so the UI can render one profile with many services without special-casing single-service providers.',
       outcome:
-        'A working marketplace platform demonstrating full-stack product thinking — from data modeling through to a usable booking flow. PLACEHOLDER: update with current deployment status.',
+        'A working marketplace platform demonstrating full-stack product thinking — from data modeling through to a usable booking flow.',
       lessons:
         'Reinforced the value of designing data models around real-world flexibility (one provider, many services) before writing UI code.',
     },
