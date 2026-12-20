@@ -1,9 +1,14 @@
 export default function ProjectCard({ project, onViewCaseStudy }) {
   return (
     <article className={`card project-card reveal ${project.featured ? 'featured' : ''}`}>
-      <div className="project-media">
+      <div className="project-media" style={project.imageBg ? { background: project.imageBg } : undefined}>
         {project.image ? (
-          <img src={project.image} alt={`${project.title} preview`} loading="lazy" />
+          <img
+            src={project.image}
+            alt={`${project.title} preview`}
+            loading="lazy"
+            style={project.imageFit ? { objectFit: project.imageFit } : undefined}
+          />
         ) : (
           <span className="placeholder-mark">Add screenshot: {project.title.toLowerCase().replace(/\s+/g, '-')}.png</span>
         )}

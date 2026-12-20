@@ -82,6 +82,47 @@ export const projects = [
     },
   },
   {
+    id: 'jtech',
+    featured: true,
+    title: 'JTech Landing Page',
+    category: 'Front-End · E-commerce',
+    badges: ['Front-End', 'Responsive'],
+    description:
+      'A multi-page, fully responsive website for JTech, a demo online shop selling tech gadgets, with a working shopping cart, form validation and a mobile-friendly layout.',
+    technologies: ['HTML', 'CSS', 'Bootstrap 5', 'JavaScript'],
+    githubUrl: 'https://github.com/joywuese74-web/saiket-fullstack-internship/tree/main/Task2_Landing_Page',
+    liveUrl: 'https://saiket-fullstack-internship.vercel.app/task2/index.html',
+    image: '/projects/jtech.png',
+    imageFit: 'contain', // show the whole screenshot instead of cropping it
+    imageBg: '#f8fbff',
+    status: 'Complete',
+    caseStudy: {
+      overview:
+        'JTech is a demo online shop for tech gadgets, built as Task 2 of the SaiKet Systems Full Stack Development internship. It has four pages: Home, Products, Why JTech and Contact.',
+      problem:
+        'An online shop has to let visitors browse products, collect what they want and contact the shop, and it has to work equally well on a laptop, a tablet and a phone.',
+      solution:
+        'Built the pages with HTML, CSS and Bootstrap 5, and added vanilla JavaScript for a slide-out shopping cart and form validation. The Bootstrap grid shows 3 products per row on laptops, 2 on tablets and 1 on phones.',
+      role:
+        'Designed and built the whole site: page layouts, responsive styling and all the JavaScript behaviour.',
+      keyFeatures: [
+        'Add to Cart with a counter animation and a pop-up naming the product',
+        'Slide-out cart panel with quantities, remove, clear and an estimated total',
+        'Cart saved in localStorage, so it stays the same across pages and visits',
+        'Newsletter and contact form validation with clear error and success messages',
+        'Responsive Bootstrap grid and a collapsible navbar that keeps the cart visible',
+      ],
+      challenges:
+        'Keeping the cart the same on every page and after a refresh, with no server to store it.',
+      solutions:
+        'Saved the cart items as JSON in localStorage and rebuilt the cart panel from that saved data whenever a page loads.',
+      outcome:
+        'A working multi-page demo shop, deployed on Vercel together with the other internship projects.',
+      lessons:
+        'Practised DOM manipulation, browser storage, form validation and responsive layout with Bootstrap.',
+    },
+  },
+  {
     id: 'ascii-art-web',
     featured: true,
     title: 'ASCII Art Web',
