@@ -92,7 +92,7 @@ export const projects = [
     technologies: ['Go', 'HTML/CSS', 'Banner file parsing'],
     githubUrl: 'https://github.com/joywuese74-web/ascii-art-web',
     liveUrl: '',
-    image: null,
+    image: '/projects/ascii-art-web.png',
     status: 'Complete',
     caseStudy: {
       overview:
@@ -117,43 +117,6 @@ export const projects = [
         'A functioning web tool that reliably converts text to ASCII art across the supported banner styles.',
       lessons:
         'Deepened understanding of string/rune handling in Go and how to structure a small but correct text-processing pipeline.',
-    },
-  },
-  {
-    id: 'cli-calculator',
-    featured: false,
-    title: 'CLI Calculator',
-    category: 'Go · CLI',
-    badges: ['Go', 'CLI'],
-    description:
-      'A command-line calculator built in Go, supporting core arithmetic operations with interactive input handling.',
-    technologies: ['Go'],
-    githubUrl: 'https://github.com/joywuese74-web', // TODO: replace with the CLI Calculator repo link
-    liveUrl: '',
-    image: null,
-    status: 'Complete',
-    caseStudy: {
-      overview:
-        'A terminal-based calculator that takes interactive input and performs arithmetic operations, with error handling for invalid input.',
-      problem:
-        'A CLI tool needs to handle arbitrary user input gracefully — malformed expressions, division by zero, and unexpected characters — without crashing.',
-      solution:
-        'Built an interactive read-parse-evaluate loop in Go that validates input before performing operations and reports clear errors instead of failing silently.',
-      role: 'Designed and implemented the entire application, including input parsing and the control flow loop.',
-      keyFeatures: [
-        'Addition, subtraction, multiplication, and division',
-        'Interactive prompt for continuous calculations',
-        'Input validation and error messages',
-        'Exit/quit handling',
-      ],
-      challenges:
-        'Handling invalid or malformed input (e.g. division by zero, non-numeric values) without the program exiting unexpectedly.',
-      solutions:
-        'Wrapped parsing and evaluation in explicit error checks, surfacing readable messages back to the user and continuing the loop.',
-      outcome:
-        'A stable CLI tool that handles the core arithmetic operations reliably from the terminal.',
-      lessons:
-        'Practiced fundamental Go control flow, input parsing, and defensive error handling patterns used throughout backend work.',
     },
   },
 ]
